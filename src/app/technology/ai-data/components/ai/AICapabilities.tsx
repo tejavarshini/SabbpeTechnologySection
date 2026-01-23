@@ -7,32 +7,32 @@ const capabilities = [
   {
     icon: "🛡️",
     title: "Payment Protection",
-    description: "AI watches every transaction like a security guard, instantly flagging anything unusual while you go about your day worry-free."
+    description: "Stops fraud before it happens"
   },
   {
     icon: "📊",
     title: "Smart Spending Insights",
-    description: "Your AI assistant learns your spending habits and provides helpful insights - like noticing you spend more on coffee than you realized."
+    description: "Understand your spending patterns"
   },
   {
     icon: "🎯",
     title: "Faster Payments",
-    description: "Behind the scenes, AI picks the quickest route for your payments, ensuring your money reaches its destination fast every time."
+    description: "Money reaches instantly via best route"
   },
   {
     icon: "💬",
     title: "24/7 Chat Support",
-    description: "Get instant answers to your payment questions anytime. Our AI chatbot understands what you're asking and helps immediately."
+    description: "Get instant answers anytime"
   },
   {
     icon: "🔍",
     title: "Pattern Learning",
-    description: "The more you use SabbPe, the smarter it gets - learning your patterns to make your experience more personalized and secure."
+    description: "App learns and adapts to you"
   },
   {
     icon: "⚡",
     title: "Background Optimization",
-    description: "AI works behind the scenes to make your app faster and smoother - you just notice everything works better."
+    description: "Faster, smoother experience overall"
   }
 ];
 

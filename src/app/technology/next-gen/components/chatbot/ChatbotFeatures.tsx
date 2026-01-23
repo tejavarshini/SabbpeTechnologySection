@@ -7,32 +7,32 @@ const features = [
   {
     icon: "🗣️",
     title: "Natural Conversations",
-    description: "Chat naturally like texting a friend. Understands what you mean, not just keywords."
+    description: "Chat like texting a friend"
   },
   {
     icon: "⚡",
     title: "Instant Responses",
-    description: "Get answers in seconds without waiting. Solves simple payment issues instantly on the spot."
+    description: "Get answers in seconds"
   },
   {
     icon: "🌍",
     title: "Multiple Languages",
-    description: "Communicate in your preferred language. Switches seamlessly to help customers feel comfortable."
+    description: "Communicate in your preferred language"
   },
   {
     icon: "🧠",
     title: "Learns From Interactions",
-    description: "Gets smarter with every conversation. Remembers questions and continuously improves answers."
+    description: "Gets smarter with every conversation"
   },
   {
     icon: "🔄",
     title: "Seamless Handoffs",
-    description: "Complex issues connect to human agents. Shares conversation history so you don't repeat yourself."
+    description: "Connect to humans when needed"
   },
   {
     icon: "📊",
     title: "Personalized Help",
-    description: "Recognizes your account and history. Gives relevant answers without asking basic details repeatedly."
+    description: "Relevant answers for your account"
   }
 ];
 

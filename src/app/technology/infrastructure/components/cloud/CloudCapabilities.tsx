@@ -7,32 +7,32 @@ const capabilities = [
   {
     icon: "🌍",
     title: "Global Reach",
-    description: "Your payments work anywhere in the world instantly, thanks to cloud servers spread across multiple locations that keep everything fast."
+    description: "Payments work instantly anywhere in the world"
   },
   {
     icon: "⚡",
     title: "Handles Peak Times",
-    description: "During busy hours or festivals when everyone's making payments, the system automatically expands to handle the rush without slowing down."
+    description: "System scales automatically during busy hours"
   },
   {
     icon: "🔄",
     title: "Automatic Backups",
-    description: "Your transaction history and account information are constantly saved across multiple secure locations, so nothing ever gets lost."
+    description: "Your data is always safely protected"
   },
   {
     icon: "🛡️",
     title: "Built-In Protection",
-    description: "Cloud security works like multiple layers of guards, protecting your payment data from unauthorized access 24/7."
+    description: "Multiple security layers keep data safe 24/7"
   },
   {
     icon: "📊",
     title: "Instant Updates",
-    description: "New features and security improvements roll out automatically—you always get the latest version without downloading anything."
+    description: "Always get latest features and security patches"
   },
   {
     icon: "💪",
     title: "Never Goes Down",
-    description: "If one server has issues, others instantly take over. You never notice because the system is designed to never stop working."
+    description: "System keeps running even if one server fails"
   }
 ];
 

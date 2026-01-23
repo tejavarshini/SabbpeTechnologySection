@@ -7,32 +7,32 @@ const capabilities = [
   {
     icon: "🛍️",
     title: "Virtual Shopping",
-    description: "Browse virtual stores and examine 3D products. Complete purchases with gestures in immersive environments."
+    description: "Browse 3D stores and buy with gestures"
   },
   {
     icon: "👔",
     title: "AR Try-Before-Buy",
-    description: "See how clothes or makeup look using your phone. Buy instantly without leaving AR experience."
+    description: "See how items look before buying"
   },
   {
     icon: "🏠",
     title: "Virtual Real Estate",
-    description: "Purchase land and properties in metaverse platforms. Own digital assets paid through SabbPe instantly."
+    description: "Own digital properties instantly"
   },
   {
     icon: "🎮",
     title: "In-Game Purchases",
-    description: "Buy items and upgrades without removing headset. Payments happen seamlessly while staying immersed."
+    description: "Buy items without removing headset"
   },
   {
     icon: "🎨",
     title: "Digital Collectibles",
-    description: "Purchase unique virtual art and collectibles. Display, trade, or use across compatible virtual platforms."
+    description: "Collect and trade virtual art"
   },
   {
     icon: "🤝",
     title: "Virtual Events",
-    description: "Attend concerts and conferences virtually. Buy tickets and merchandise through intuitive metaverse payments."
+    description: "Attend concerts and buy tickets virtually"
   }
 ];
 

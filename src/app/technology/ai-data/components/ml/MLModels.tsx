@@ -7,32 +7,32 @@ const models = [
   {
     icon: "🛡️",
     title: "Learning Your Normal",
-    description: "The app watches your typical spending habits—favorite stores, usual amounts, regular times—so it can instantly spot when something doesn't fit your pattern."
+    description: "Spots unusual transactions instantly"
   },
   {
     icon: "📊",
     title: "Smarter Over Time",
-    description: "Every payment you make teaches the app something new. The more you use SabbPe, the better it understands what's normal for you and what's suspicious."
+    description: "Gets better with every transaction"
   },
   {
     icon: "🎯",
     title: "Personalized Insights",
-    description: "Based on what it's learned about your habits, the app can give you meaningful spending insights that actually make sense for your lifestyle."
+    description: "Recommendations made just for you"
   },
   {
     icon: "⚡",
     title: "Better Payment Routes",
-    description: "The app learns which payment paths work best for you and automatically uses them, making your transactions faster and more reliable over time."
+    description: "Finds fastest paths automatically"
   },
   {
     icon: "🔍",
     title: "Spotting the Unusual",
-    description: "When a payment looks different from everything the app has learned about you—wrong location, odd amount, strange merchant—it notices immediately."
+    description: "Catches suspicious activity instantly"
   },
   {
     icon: "💡",
     title: "Adapting to You",
-    description: "Your home screen, shortcuts, and suggestions evolve based on how you actually use the app, creating an experience that feels custom-built for you."
+    description: "Customizes your experience over time"
   }
 ];
 

@@ -80,7 +80,7 @@ export function Navbar() {
           className={styles.navigationMenu}
           suppressHydrationWarning
         >
-          <NavigationMenu.List className={styles.menuList}>
+          <NavigationMenu.List className={styles.menuList} suppressHydrationWarning>
             {/* Products Mega Menu - Capsule Style */}
             <NavigationMenu.Item value="products" className={styles.menuItem}>
               <motion.div
@@ -91,6 +91,7 @@ export function Navbar() {
                 <NavigationMenu.Trigger
                   className={styles.capsuleButtonInner}
                   data-navigation-menu-trigger="products"
+                  suppressHydrationWarning
                 >
                   Products
                 </NavigationMenu.Trigger>
@@ -98,6 +99,7 @@ export function Navbar() {
               <NavigationMenu.Content
                 className={styles.content}
                 data-navigation-menu-content="products"
+                suppressHydrationWarning
               >
                 <AnimatePresence>
                   {value === "products" && (
@@ -125,6 +127,7 @@ export function Navbar() {
                 <NavigationMenu.Trigger
                   className={styles.capsuleButtonInner}
                   data-navigation-menu-trigger="technology"
+                  suppressHydrationWarning
                 >
                   Technology
                 </NavigationMenu.Trigger>
@@ -132,6 +135,7 @@ export function Navbar() {
               <NavigationMenu.Content
                 className={styles.content}
                 data-navigation-menu-content="technology"
+                suppressHydrationWarning
               >
                 <AnimatePresence>
                   {value === "technology" && (

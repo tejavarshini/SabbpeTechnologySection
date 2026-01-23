@@ -22,9 +22,9 @@ const flowSteps = [
     description: "Compares with millions of similar transactions"
   },
   {
-    icon: "✅",
-    title: "Decision Made",
-    description: "Approved in milliseconds or flagged if suspicious"
+    icon: "⚡",
+    title: "Fast Routing",
+    description: "Enables fast transaction room"
   }
 ];
 

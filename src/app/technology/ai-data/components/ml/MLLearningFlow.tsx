@@ -167,7 +167,7 @@ export function MLLearningFlow() {
                     animate={
                       isInView
                         ? {
-                            y: [0, 5, 0],
+                            x: [0, 5, 0],
                           }
                         : {}
                     }
@@ -178,7 +178,7 @@ export function MLLearningFlow() {
                       ease: "easeInOut"
                     }}
                   >
-                    ↓
+                    →
                   </motion.div>
                 </motion.div>
               )}

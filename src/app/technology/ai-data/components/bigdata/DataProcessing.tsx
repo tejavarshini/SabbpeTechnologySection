@@ -7,32 +7,32 @@ const technologies = [
   {
     icon: "📝",
     title: "Capturing Every Detail",
-    description: "Every payment creates a story—when it happened, where, how fast it processed. We capture all of this without missing anything, building a complete picture."
+    description: "Record all payment information in real-time"
   },
   {
     icon: "🗂️",
     title: "Organizing the Information",
-    description: "Thousands of payments flowing through every hour get organized automatically, making it easy to find patterns and answer questions later."
+    description: "Arrange data to find patterns easily"
   },
   {
     icon: "🔄",
     title: "Continuous Collection",
-    description: "Information flows in constantly as users make payments. The system handles this 24/7 without slowing down or losing track of anything."
+    description: "Data flows in 24/7 without slowdowns"
   },
   {
     icon: "📈",
     title: "Spotting Trends",
-    description: "See how payment patterns change over time—daily peaks, seasonal trends, growing categories—all tracked automatically from real usage."
+    description: "See payment patterns and seasonal changes"
   },
   {
     icon: "🎯",
     title: "Centralized View",
-    description: "All your payment information in one place, ready to answer questions about your business without digging through separate systems."
+    description: "All information in one easy-to-use place"
   },
   {
     icon: "🔍",
     title: "Finding Answers Fast",
-    description: "Need to know something specific? Get answers in seconds, even when searching through millions of transactions."
+    description: "Get results in seconds, even for millions"
   }
 ];
 

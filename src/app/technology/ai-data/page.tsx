@@ -18,8 +18,9 @@ import { DataFlowVisualization } from "./components/bigdata/DataFlowVisualizatio
 import { AnalyticsCapabilities } from "./components/bigdata/AnalyticsCapabilities";
 import { DataInsights } from "./components/bigdata/DataInsights";
 import { BigDataCTASection } from "./components/bigdata/BigDataCTASection";
-import { AnimationPlaceholder } from "@/components/AnimationPlaceholder/AnimationPlaceholder";
 import styles from "./page.module.css";
+
+
 
 export default function AIDataPage() {
   return (
@@ -30,12 +31,6 @@ export default function AIDataPage() {
         <section id="artificial-intelligence" className={styles.section}>
           <AIHero />
           <AICapabilities />
-          <AnimationPlaceholder 
-            id="ai-custom-demo"
-            title="AI Feature Animation"
-            description="Add custom AI visualization - fraud detection, image recognition, or chatbot interaction"
-            height="450px"
-          />
           <AIProcessFlow />
           <AIUseCases />
           <AIBenefits />
@@ -46,12 +41,6 @@ export default function AIDataPage() {
         <section id="machine-learning" className={styles.section}>
           <MLHero />
           <MLModels />
-          <AnimationPlaceholder 
-            id="ml-training-demo"
-            title="ML Training Animation"
-            description="Visualize model training process - neural networks, accuracy improvement, or prediction demo"
-            height="450px"
-          />
           <MLLearningFlow />
           <MLApplications />
           <MLMetrics />
@@ -62,12 +51,6 @@ export default function AIDataPage() {
         <section id="big-data" className={styles.section}>
           <BigDataHero />
           <DataProcessing />
-          <AnimationPlaceholder 
-            id="bigdata-pipeline-demo"
-            title="Data Pipeline Animation"
-            description="Show real-time data processing - streaming data, batch processing, or analytics dashboard"
-            height="450px"
-          />
           <DataFlowVisualization />
           <AnalyticsCapabilities />
           <DataInsights />

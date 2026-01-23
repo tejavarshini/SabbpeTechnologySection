@@ -7,32 +7,32 @@ const capabilities = [
   {
     icon: "⌚",
     title: "Wearable Payments",
-    description: "Pay with a tap of your smartwatch or fitness band. Your payment credentials sync securely to wearable devices for quick, contactless transactions."
+    description: "Pay with a tap on your smartwatch"
   },
   {
     icon: "🚗",
     title: "Connected Vehicles",
-    description: "Your car can pay for parking, tolls, and fuel automatically. Drive through, and payments happen seamlessly without stopping or pulling out your wallet."
+    description: "Car pays for parking and fuel automatically"
   },
   {
     icon: "🏠",
     title: "Smart Home Integration",
-    description: "Home devices can handle payments—smart refrigerators reordering groceries, thermostats paying utility bills, or speakers confirming purchases by voice."
+    description: "Devices handle payments on their own"
   },
   {
     icon: "🏪",
     title: "Automated Retail",
-    description: "Walk into a store, pick items, and walk out. IoT sensors track what you took and charge your account automatically—no checkout lines."
+    description: "Pick, walk out, pay automatically"
   },
   {
     icon: "📱",
     title: "Real-Time Notifications",
-    description: "Connected devices instantly alert you about payments. Your watch buzzes for approvals, your phone shows confirmations—everything happens in real-time."
+    description: "Instant payment alerts on all devices"
   },
   {
     icon: "🔐",
     title: "Secure Device Authentication",
-    description: "Each IoT device has unique credentials that verify payments are authorized. Multiple security layers protect transactions across all connected devices."
+    description: "Each device has unique security credentials"
   }
 ];
 

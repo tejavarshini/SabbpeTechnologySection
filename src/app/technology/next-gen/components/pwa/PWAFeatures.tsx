@@ -7,32 +7,32 @@ const features = [
   {
     icon: "⚡",
     title: "Lightning Fast",
-    description: "Pages load instantly with smooth transitions. Responds immediately like a native phone app."
+    description: "Pages load instantly like native apps"
   },
   {
     icon: "📴",
     title: "Works Offline",
-    description: "View recent transactions without internet. Saves important information for offline access anytime."
+    description: "Access transactions without internet"
   },
   {
     icon: "🏠",
     title: "Add to Home Screen",
-    description: "Save to phone like regular apps. Looks identical but uses almost no storage space."
+    description: "Install like regular apps with minimal storage"
   },
   {
     icon: "🔔",
     title: "Push Notifications",
-    description: "Get instant alerts about payments and transactions. Just like notifications from traditional apps."
+    description: "Get instant payment alerts anytime"
   },
   {
     icon: "🔄",
     title: "Auto-Updates",
-    description: "Always get latest version automatically. No manual downloads or update messages blocking access."
+    description: "Always latest version automatically"
   },
   {
     icon: "💾",
     title: "Minimal Storage",
-    description: "Uses fraction of traditional app space. No deleting photos for updates—everything stays cloud-based."
+    description: "Uses fraction of traditional app space"
   }
 ];
 

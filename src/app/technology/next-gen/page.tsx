@@ -3,6 +3,7 @@
 import React from "react";
 import { Navbar } from "@/components/Navbar/Navbar";
 import { Footer } from "@/components/Footer/Footer";
+
 import styles from "./page.module.css";
 
 // Chatbot Development Components
@@ -29,8 +30,9 @@ import { MetaverseApplications } from "./components/metaverse/MetaverseApplicati
 import { MetaverseBenefits } from "./components/metaverse/MetaverseBenefits";
 import { MetaverseCTASection } from "./components/metaverse/MetaverseCTASection";
 
-// Animation Placeholder
-import { AnimationPlaceholder } from "@/components/AnimationPlaceholder/AnimationPlaceholder";
+
+
+
 
 export default function NextGenPage() {
   return (
@@ -42,11 +44,6 @@ export default function NextGenPage() {
           <ChatbotHero />
           <ChatbotFeatures />
           <ChatConversationFlow />
-          <AnimationPlaceholder
-            id="chatbot-conversation-demo"
-            title="Interactive Chatbot Demo"
-            description="Experience natural conversations with our AI-powered chatbot"
-          />
           <ChatbotBenefits />
           <ChatbotCTASection />
         </section>
@@ -56,11 +53,6 @@ export default function NextGenPage() {
           <PWAHero />
           <PWAFeatures />
           <PWAInstallFlow />
-          <AnimationPlaceholder
-            id="pwa-installation-demo"
-            title="PWA Installation Demo"
-            description="See how seamlessly users can install your Progressive Web App"
-          />
           <PWABenefits />
           <PWACTASection />
         </section>
@@ -70,11 +62,6 @@ export default function NextGenPage() {
           <MetaverseHero />
           <MetaverseCapabilities />
           <MetaversePaymentFlow />
-          <AnimationPlaceholder
-            id="metaverse-experience-demo"
-            title="Immersive Experience Demo"
-            description="Step into the future with our metaverse and AR/VR solutions"
-          />
           <MetaverseBenefits />
           <MetaverseCTASection />
         </section>
