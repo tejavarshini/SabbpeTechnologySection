@@ -1,9 +1,11 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import styles from "./IoTCTASection.module.css";
 
 export function IoTCTASection() {
+  const router = useRouter();
   return (
     <section className={styles.section}>
       <div className={styles.container}>
@@ -23,6 +25,7 @@ export function IoTCTASection() {
               className={styles.primaryButton}
               whileHover={{ scale: 1.02, y: -2 }}
               whileTap={{ scale: 0.98 }}
+              onClick={() => router.push("/contact")}
             >
               Discover Connected Payments
               <span className={styles.arrow}>→</span>
